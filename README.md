@@ -1,1 +1,2 @@
-# var-capstone-app
+# var-career-simulator
+capstone
